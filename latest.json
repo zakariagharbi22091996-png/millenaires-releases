@@ -1,11 +1,11 @@
 {
-    "build":  1795804023,
-    "version":  "2026.11.27-1925",
+    "build":  1795812868,
+    "version":  "2026.11.27-2153",
     "date":  "2026-11-27",
-    "notes":  "Nouvelle civilisation : Carthage ! Hannibal Barca, Bataillon sacré, éléphants de guerre, cavalier numide, quinquérème, éléphant mécanique, colosse Surus et Grand Cothon, avec des voix en vrai tunisien.\nNouveau : quatre bêtes légendaires avec leurs repaires, nouvelle roulade d\u0027esquive du général.\nCorrections : le général ne tourne plus sur lui-même à l\u0027arrêt, les unités s\u0027arrêtent net en arrivant, la minicarte ne tourne plus en vue TPS, bases plus fluides dans les grosses parties.",
+    "notes":  "Optimisation : jusqu\u0027à 40 % d\u0027images par seconde en plus (ombres allégées, sans différence à l\u0027œil).\nGénéral : nouvelle série de coups d\u0027épée, il reste en garde entre les coups.\nVoix : plus de répétitions, aucune réplique deux fois de suite, moins de bavardage quand on clique vite.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1v4eSzv77PQuCpDrDuOSdPOdCy-KuVwNi\u0026export=download\u0026confirm=t",
-                "size":  4210589425,
-                "sha256":  "d78eca0b9120c22f80f21d9aa72bf15b2129b366b386be26ed249abd730b30c3"
+                "url":  "https://drive.usercontent.google.com/download?id=1UfLbiLPHAaxaHOq9F335tsKYRbJ072mO\u0026export=download\u0026confirm=t",
+                "size":  4210593354,
+                "sha256":  "e69e5bb5882c216e0eeb52acf690048772cc7d3f329414967443a040ab501d9d"
             }
 }
