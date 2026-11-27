@@ -1,11 +1,11 @@
 {
-    "build":  1795770382,
-    "version":  "2026.11.27-1004",
+    "build":  1795804023,
+    "version":  "2026.11.27-1925",
     "date":  "2026-11-27",
-    "notes":  "Multijoueur bien plus réactif : les ordres partent en 0,1 à 0,2 s, le général bouge tout de suite en vue TPS, panneau ping et images/s.\nNouveau : dromadaires et éléphants, charrette du marchand, étendards en tissu, ordre « Tir en salve », on ne perd que sans forum ni villageois.\nCorrections : la touche V ne supprime plus le général, le général britannique ne disparaît plus sous un casque, villageois plus forts contre les loups.",
+    "notes":  "Nouvelle civilisation : Carthage ! Hannibal Barca, Bataillon sacré, éléphants de guerre, cavalier numide, quinquérème, éléphant mécanique, colosse Surus et Grand Cothon, avec des voix en vrai tunisien.\nNouveau : quatre bêtes légendaires avec leurs repaires, nouvelle roulade d\u0027esquive du général.\nCorrections : le général ne tourne plus sur lui-même à l\u0027arrêt, les unités s\u0027arrêtent net en arrivant, la minicarte ne tourne plus en vue TPS, bases plus fluides dans les grosses parties.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1bwRasm9Xg07zB2ldq8mg_yNlRG6K0cte\u0026export=download\u0026confirm=t",
-                "size":  4113646120,
-                "sha256":  "fcdb8799c91925a8f227ed87285bea95b6c33740eeeff81b1e1ff2a0e289b603"
+                "url":  "https://drive.usercontent.google.com/download?id=1v4eSzv77PQuCpDrDuOSdPOdCy-KuVwNi\u0026export=download\u0026confirm=t",
+                "size":  4210589425,
+                "sha256":  "d78eca0b9120c22f80f21d9aa72bf15b2129b366b386be26ed249abd730b30c3"
             }
 }
