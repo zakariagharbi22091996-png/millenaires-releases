@@ -1,11 +1,11 @@
 {
-    "build":  1794012953,
-    "version":  "2026.11.07-2",
-    "date":  "2026-11-07",
-    "notes":  "Unités légendaires : vrais modèles pour la Forteresse orbitale, le Dreadnought volant, le Sphinx de guerre, le Landkreuzer Oméga et le Centurion-Titan, et un nouveau Fenrir.\nCorrections : les grosses unités se cliquent enfin sur tout leur modèle.\nÉquilibrage : Américains renforcés en début de partie (infanterie, récolte, technologie de récolte plus tôt).",
+    "build":  1795770382,
+    "version":  "2026.11.27-1004",
+    "date":  "2026-11-27",
+    "notes":  "Multijoueur bien plus réactif : les ordres partent en 0,1 à 0,2 s, le général bouge tout de suite en vue TPS, panneau ping et images/s.\nNouveau : dromadaires et éléphants, charrette du marchand, étendards en tissu, ordre « Tir en salve », on ne perd que sans forum ni villageois.\nCorrections : la touche V ne supprime plus le général, le général britannique ne disparaît plus sous un casque, villageois plus forts contre les loups.",
     "zip":  {
-                "url":  "https://github.com/zakariagharbi22091996-png/millenaires-releases/releases/download/b1794012953/Millenaires-win64.zip",
-                "size":  2052431713,
-                "sha256":  "acd2af20825e76cab3bf13ac88622cfdef32de89ea427b6846392fc5edf2cc4e"
+                "url":  "https://drive.usercontent.google.com/download?id=1bwRasm9Xg07zB2ldq8mg_yNlRG6K0cte\u0026export=download\u0026confirm=t",
+                "size":  4113646120,
+                "sha256":  "fcdb8799c91925a8f227ed87285bea95b6c33740eeeff81b1e1ff2a0e289b603"
             }
 }
