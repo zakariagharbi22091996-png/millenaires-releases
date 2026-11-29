@@ -1,11 +1,11 @@
 {
-    "build":  1795963083,
-    "version":  "2026.11.29-1536",
+    "build":  1795966579,
+    "version":  "2026.11.29-1634",
     "date":  "2026-11-29",
-    "notes":  "Général : course de soldat plus sobre (plus de déhanché) et vrai saut (élan, genoux repliés, réception amortie, arme gardée en main).\nToujours dedans : Carthage, les voix sans répétition, la fluidité et les nouveaux coups d\u0027épée.",
+    "notes":  "Général : nouvelles animations d\u0027attaque pour toutes les armes (épée, hache, masse, armes à deux mains, hallebarde et lance, javelot, arc, arbalète, mousquet), tirées de packs d\u0027animations gratuits faits par des animateurs.\nAussi : course de soldat plus sobre et nouveau saut.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=17CPQuUPhAxnchDxgSkhSk7CzNzAcx13X\u0026export=download\u0026confirm=t",
-                "size":  4210608506,
-                "sha256":  "dc494146aeaa1ee747cbfde7cc9fc04b9c6f5bdacf4438aba25b1bd0b2c8d047"
+                "url":  "https://drive.usercontent.google.com/download?id=1OYBZqi_lAi_YhaBDr226fxsJLIvArLIt\u0026export=download\u0026confirm=t",
+                "size":  4210824467,
+                "sha256":  "299035a797c960a9003b3b97512e6f59d7a7cf3b9b7a242cc74a04f5c1dabca3"
             }
 }
