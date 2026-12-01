@@ -1,11 +1,11 @@
 {
-    "build":  1795966579,
-    "version":  "2026.11.29-1634",
-    "date":  "2026-11-29",
-    "notes":  "Général : nouvelles animations d\u0027attaque pour toutes les armes (épée, hache, masse, armes à deux mains, hallebarde et lance, javelot, arc, arbalète, mousquet), tirées de packs d\u0027animations gratuits faits par des animateurs.\nAussi : course de soldat plus sobre et nouveau saut.",
+    "build":  1796168783,
+    "version":  "2026.12.02-0044",
+    "date":  "2026-12-02",
+    "notes":  "Mode test en 1 clic au menu, 14 skins de commandants branchés, infobulles détaillées des stats du Général (I \u0026 K), file d\u0027attaque TPS fluide, course sobre \u0026 saut en armure, correction des éléphants de Carthage (combat Éditeur + fin du balancement/saut), sons baies \u0026 robots/sci-fi adoucis, nouveaux bâtiments PBR 2K (Âges 0 à 5, châteaux et merveilles).",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1OYBZqi_lAi_YhaBDr226fxsJLIvArLIt\u0026export=download\u0026confirm=t",
-                "size":  4210824467,
-                "sha256":  "299035a797c960a9003b3b97512e6f59d7a7cf3b9b7a242cc74a04f5c1dabca3"
+                "url":  "https://drive.usercontent.google.com/download?id=1pZECrLYvaRgY4SG20-0yaKnv-NwhM-ui\u0026export=download\u0026confirm=t",
+                "size":  4598599800,
+                "sha256":  "081687790a6960874191a28553851bc835530992e2af9012af57b82346667431"
             }
 }
