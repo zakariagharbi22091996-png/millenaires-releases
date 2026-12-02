@@ -1,11 +1,11 @@
 {
-    "build":  1796168783,
-    "version":  "2026.12.02-0044",
+    "build":  1796243115,
+    "version":  "2026.12.02-2123",
     "date":  "2026-12-02",
-    "notes":  "Mode test en 1 clic au menu, 14 skins de commandants branchés, infobulles détaillées des stats du Général (I \u0026 K), file d\u0027attaque TPS fluide, course sobre \u0026 saut en armure, correction des éléphants de Carthage (combat Éditeur + fin du balancement/saut), sons baies \u0026 robots/sci-fi adoucis, nouveaux bâtiments PBR 2K (Âges 0 à 5, châteaux et merveilles).",
+    "notes":  "Multijoueur : la « Carte révélée » ne désynchronise plus les parties en réseau.\nGénéral : le cheval peut sauter, plus de clics perdus pendant les coups, course sobre et saut nets.\nAussi : voix de Carthage aux fins de phrase complètes, skin du général carthaginois à tous les âges, fumée des forges revenue, sons de baies et de tirs plus doux.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1pZECrLYvaRgY4SG20-0yaKnv-NwhM-ui\u0026export=download\u0026confirm=t",
-                "size":  4598599800,
-                "sha256":  "081687790a6960874191a28553851bc835530992e2af9012af57b82346667431"
+                "url":  "https://drive.usercontent.google.com/download?id=1vY-x5rlA96ftA9oV3ZBTZEFJqm34PYY3\u0026export=download\u0026confirm=t",
+                "size":  4625092712,
+                "sha256":  "6162e0d711c70c0b01711e4a896cef20db1f574629b68398979de97a8bd74b73"
             }
 }
