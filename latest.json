@@ -1,11 +1,11 @@
 {
-    "build":  1796243115,
-    "version":  "2026.12.02-2123",
-    "date":  "2026-12-02",
-    "notes":  "Multijoueur : la « Carte révélée » ne désynchronise plus les parties en réseau.\nGénéral : le cheval peut sauter, plus de clics perdus pendant les coups, course sobre et saut nets.\nAussi : voix de Carthage aux fins de phrase complètes, skin du général carthaginois à tous les âges, fumée des forges revenue, sons de baies et de tirs plus doux.",
+    "build":  1796254202,
+    "version":  "2026.12.03-0028",
+    "date":  "2026-12-03",
+    "notes":  "Général : 24 arbres de compétences, un par commandant, avec une infobulle sur chaque talent et chaque statistique.\nBêtes légendaires : le Roc des montagnes et Abysse de la haute mer arrivent, et les coups balayants des bêtes touchent enfin.\nAussi : 6 skins de commandant corrigés, 8 nouvelles voix de Carthage (dont le cri du tourbillon), un cri propre à chaque bête, et le Mode test qui démarre sur ta base.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1vY-x5rlA96ftA9oV3ZBTZEFJqm34PYY3\u0026export=download\u0026confirm=t",
-                "size":  4625092712,
-                "sha256":  "6162e0d711c70c0b01711e4a896cef20db1f574629b68398979de97a8bd74b73"
+                "url":  "https://drive.usercontent.google.com/download?id=1iywqAxjPp14aFTubdkijbr4SSjv6yhUc\u0026export=download\u0026confirm=t",
+                "size":  4625469240,
+                "sha256":  "77aed9c1e24c54a6fdba3436447dc896a2ac24c165fb6525dfc8926fa1a0beeb"
             }
 }
