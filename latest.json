@@ -1,11 +1,11 @@
 {
-    "build":  1796410613,
-    "version":  "2026.12.04-1955",
+    "build":  1796424976,
+    "version":  "2026.12.04-2355",
     "date":  "2026-12-04",
-    "notes":  "Version du 4 décembre au soir : grottes (maintenir E pour entrer), coup lourd qui se charge enfin, alerte d’attaque avec signal sur la mini-carte, Espace recentre la sélection, l’ordre libre attaque unités puis bâtiments, moutons qu’on mène au forum, démarche du dromadaire corrigée, couronnes sans crâne ouvert, option « Secousses de la caméra », et le multi avec les joueurs sous Linux (Proton).",
+    "notes":  "3e personne : le demi-tour du général (droite ↔ gauche) est maintenant un pivot fluide, sans à-coup.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1k9TNhS3vc8q__3rN_VfMZ7rWrE8nEWBD\u0026export=download\u0026confirm=t",
-                "size":  4646086412,
-                "sha256":  "4b4a04c8f6609cddbbe4310da73ab5cbabea9a1d204c705b4bbf5e3e6533da3f"
+                "url":  "https://drive.usercontent.google.com/download?id=1NJfw7EGRAEVwe8g1h_Kfy-la8lolIoaa\u0026export=download\u0026confirm=t",
+                "size":  4640178708,
+                "sha256":  "1e2ede1e8afd986d47438033ed6827ed09b27ca944d559346593c3c21dceed98"
             }
 }
