@@ -1,11 +1,11 @@
 {
-    "build":  1796254202,
-    "version":  "2026.12.03-0028",
-    "date":  "2026-12-03",
-    "notes":  "Général : 24 arbres de compétences, un par commandant, avec une infobulle sur chaque talent et chaque statistique.\nBêtes légendaires : le Roc des montagnes et Abysse de la haute mer arrivent, et les coups balayants des bêtes touchent enfin.\nAussi : 6 skins de commandant corrigés, 8 nouvelles voix de Carthage (dont le cri du tourbillon), un cri propre à chaque bête, et le Mode test qui démarre sur ta base.",
+    "build":  1796410613,
+    "version":  "2026.12.04-1955",
+    "date":  "2026-12-04",
+    "notes":  "Version du 4 décembre au soir : grottes (maintenir E pour entrer), coup lourd qui se charge enfin, alerte d’attaque avec signal sur la mini-carte, Espace recentre la sélection, l’ordre libre attaque unités puis bâtiments, moutons qu’on mène au forum, démarche du dromadaire corrigée, couronnes sans crâne ouvert, option « Secousses de la caméra », et le multi avec les joueurs sous Linux (Proton).",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1iywqAxjPp14aFTubdkijbr4SSjv6yhUc\u0026export=download\u0026confirm=t",
-                "size":  4625469240,
-                "sha256":  "77aed9c1e24c54a6fdba3436447dc896a2ac24c165fb6525dfc8926fa1a0beeb"
+                "url":  "https://drive.usercontent.google.com/download?id=1k9TNhS3vc8q__3rN_VfMZ7rWrE8nEWBD\u0026export=download\u0026confirm=t",
+                "size":  4646086412,
+                "sha256":  "4b4a04c8f6609cddbbe4310da73ab5cbabea9a1d204c705b4bbf5e3e6533da3f"
             }
 }
