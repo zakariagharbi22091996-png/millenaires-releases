@@ -1,22 +1,22 @@
 {
-    "build":  1796577683,
-    "version":  "2026.12.06-1821",
+    "build":  1796580176,
+    "version":  "2026.12.06-1902",
     "date":  "2026-12-06",
-    "notes":  "Version Windows et Linux (multijoueur Windows/Linux), nouvelles animations humaines et cavaliers, sols, eau, ciel Jour/Nuit et arbres refaits, capes et panoplies façon César, marchands avec meneur, bûcherons et pierre corrigés.",
+    "notes":  "Correctif saccade en vue 3e personne (TPS) : generation herbe/fleurs/cailloux portee en C++ (116 ms -\u003e 1,5 ms) + prechargement asynchrone des marchands/tanieres/animaux (plus de gel 200 ms) + version Windows \u0026 Linux complete",
     "zip":  [
                 "entries 9 nested [] crc ok",
                 {
-                    "url":  "https://drive.usercontent.google.com/download?id=1R28bamwCtkScTmAKPXynARq6gC50Q7b3\u0026export=download\u0026confirm=t",
-                    "size":  4798101741,
-                    "sha256":  "444af5a3c92db0e320a24bb3868de99916710631397f6eef14b9bdb348f3ccd4"
+                    "url":  "https://drive.usercontent.google.com/download?id=1xIjdnPtu80HFnsQ2VmeZoF3rnZMViDb5\u0026export=download\u0026confirm=t",
+                    "size":  4798767233,
+                    "sha256":  "d16337331a8e991bacc6fe75842a6a983a416a11754a9ae76a32cedc9263b9c7"
                 }
             ],
     "zip_linux":  [
                       "entries 11 nested [] crc ok",
                       {
-                          "url":  "https://drive.usercontent.google.com/download?id=1A0_KMtJoHgYwdF01SFB2usUFgl0qUBv0\u0026export=download\u0026confirm=t",
-                          "size":  4763105616,
-                          "sha256":  "82d5d56fbb43969a26199125b9a2c955c35fc74752c61d198e14a8c8f56f92cd"
+                          "url":  "https://drive.usercontent.google.com/download?id=16_1_sEM2r42GR4vmKaXsg30_aPmUYE4d\u0026export=download\u0026confirm=t",
+                          "size":  4763770308,
+                          "sha256":  "6a29e4feab9cf6ef7cca046ccd5fffb6b77c76d4deae2886f39a1335c76eb0d2"
                       }
                   ]
 }
