@@ -1,11 +1,22 @@
 {
-    "build":  1796424976,
-    "version":  "2026.12.04-2355",
-    "date":  "2026-12-04",
-    "notes":  "3e personne : le demi-tour du général (droite ↔ gauche) est maintenant un pivot fluide, sans à-coup.",
-    "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1NJfw7EGRAEVwe8g1h_Kfy-la8lolIoaa\u0026export=download\u0026confirm=t",
-                "size":  4640178708,
-                "sha256":  "1e2ede1e8afd986d47438033ed6827ed09b27ca944d559346593c3c21dceed98"
-            }
+    "build":  1796577683,
+    "version":  "2026.12.06-1821",
+    "date":  "2026-12-06",
+    "notes":  "Version Windows et Linux (multijoueur Windows/Linux), nouvelles animations humaines et cavaliers, sols, eau, ciel Jour/Nuit et arbres refaits, capes et panoplies façon César, marchands avec meneur, bûcherons et pierre corrigés.",
+    "zip":  [
+                "entries 9 nested [] crc ok",
+                {
+                    "url":  "https://drive.usercontent.google.com/download?id=1R28bamwCtkScTmAKPXynARq6gC50Q7b3\u0026export=download\u0026confirm=t",
+                    "size":  4798101741,
+                    "sha256":  "444af5a3c92db0e320a24bb3868de99916710631397f6eef14b9bdb348f3ccd4"
+                }
+            ],
+    "zip_linux":  [
+                      "entries 11 nested [] crc ok",
+                      {
+                          "url":  "https://drive.usercontent.google.com/download?id=1A0_KMtJoHgYwdF01SFB2usUFgl0qUBv0\u0026export=download\u0026confirm=t",
+                          "size":  4763105616,
+                          "sha256":  "82d5d56fbb43969a26199125b9a2c955c35fc74752c61d198e14a8c8f56f92cd"
+                      }
+                  ]
 }
