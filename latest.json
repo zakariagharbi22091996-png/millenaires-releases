@@ -1,22 +1,22 @@
 {
-    "build":  1796584396,
-    "version":  "2026.12.06-2013",
-    "date":  "2026-12-06",
-    "notes":  "Saut du general refait en deux temps (vol et reception amortie) et port d\u0027armes des commandants corrige (hache viking, revolvers americains, boucliers, hallebarde), plus fluidite 3e personne, refonte carte/animations et version Windows + Linux.",
+    "build":  1796677093,
+    "version":  "2026.12.07-2158",
+    "date":  "2026-12-07",
+    "notes":  "Restauration des animations du 04/12 (général TPS et 175 unités humaines, en gardant le saut du lot 104, César/légionnaires Tripo et les commandants) ; suppression du brouillard gris de nuit (ciel étoilé pur et lisibilité RTS/TPS) ; îles artificielles (dragues et remblais âges 8-9).",
     "zip":  [
                 "entries 9 nested [] crc ok",
                 {
-                    "url":  "https://drive.usercontent.google.com/download?id=1JLVylwyD_elLSnXqqahIsD8vF4pzRPRC\u0026export=download\u0026confirm=t",
-                    "size":  4799401921,
-                    "sha256":  "777c46719183559f05dcbef953fb9b659eeb682319d4a524c8801ee0b09ba2f1"
+                    "url":  "https://drive.usercontent.google.com/download?id=10_xoTaHMG3sC7yv_RPAYxsMk2w_izSJb\u0026export=download\u0026confirm=t",
+                    "size":  4798753873,
+                    "sha256":  "5f56c195f76e4d0d8673b55d43f38bbf26f437d42d72fdb7f09b29c84cd60802"
                 }
             ],
     "zip_linux":  [
                       "entries 11 nested [] crc ok",
                       {
-                          "url":  "https://drive.usercontent.google.com/download?id=12PHvuAJrwYbDgMGWcJuBnn2oSR6wYM9N\u0026export=download\u0026confirm=t",
-                          "size":  4764404996,
-                          "sha256":  "0bc42593f7de4e660879dee004d8686d17fdb418376438a357300f2eaf089c61"
+                          "url":  "https://drive.usercontent.google.com/download?id=1iV62OCzztsG4rawxmmivbOKWnQZCQw4p\u0026export=download\u0026confirm=t",
+                          "size":  4763755444,
+                          "sha256":  "9f47221c8ac20c1775075fd2c8f9e6a81ef902f59f90480ca8758aee39feb5c2"
                       }
                   ]
 }
