@@ -1,22 +1,16 @@
 {
-    "build":  1796677093,
-    "version":  "2026.12.07-2158",
-    "date":  "2026-12-07",
-    "notes":  "Restauration des animations du 04/12 (général TPS et 175 unités humaines, en gardant le saut du lot 104, César/légionnaires Tripo et les commandants) ; suppression du brouillard gris de nuit (ciel étoilé pur et lisibilité RTS/TPS) ; îles artificielles (dragues et remblais âges 8-9).",
-    "zip":  [
-                "entries 9 nested [] crc ok",
-                {
-                    "url":  "https://drive.usercontent.google.com/download?id=10_xoTaHMG3sC7yv_RPAYxsMk2w_izSJb\u0026export=download\u0026confirm=t",
-                    "size":  4798753873,
-                    "sha256":  "5f56c195f76e4d0d8673b55d43f38bbf26f437d42d72fdb7f09b29c84cd60802"
-                }
-            ],
-    "zip_linux":  [
-                      "entries 11 nested [] crc ok",
-                      {
-                          "url":  "https://drive.usercontent.google.com/download?id=1iV62OCzztsG4rawxmmivbOKWnQZCQw4p\u0026export=download\u0026confirm=t",
-                          "size":  4763755444,
-                          "sha256":  "9f47221c8ac20c1775075fd2c8f9e6a81ef902f59f90480ca8758aee39feb5c2"
-                      }
-                  ]
+    "build": 1796677093,
+    "version": "2026.12.07-2158",
+    "date": "2026-12-07",
+    "notes": "Restauration des animations du 04/12 (général TPS et 175 unités humaines, en gardant le saut du lot 104, César/légionnaires Tripo et les commandants) ; suppression du brouillard gris de nuit (ciel étoilé pur et lisibilité RTS/TPS) ; îles artificielles (dragues et remblais âges 8-9).",
+    "zip": {
+        "url": "https://drive.usercontent.google.com/download?id=10_xoTaHMG3sC7yv_RPAYxsMk2w_izSJb&export=download&confirm=t",
+        "size": 4798753873,
+        "sha256": "5f56c195f76e4d0d8673b55d43f38bbf26f437d42d72fdb7f09b29c84cd60802"
+    },
+    "zip_linux": {
+        "url": "https://drive.usercontent.google.com/download?id=1iV62OCzztsG4rawxmmivbOKWnQZCQw4p&export=download&confirm=t",
+        "size": 4763755444,
+        "sha256": "9f47221c8ac20c1775075fd2c8f9e6a81ef902f59f90480ca8758aee39feb5c2"
+    }
 }
