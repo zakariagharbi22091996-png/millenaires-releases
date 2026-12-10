@@ -1,16 +1,16 @@
 {
-    "build": 1796677093,
-    "version": "2026.12.07-2158",
-    "date": "2026-12-07",
-    "notes": "Restauration des animations du 04/12 (général TPS et 175 unités humaines, en gardant le saut du lot 104, César/légionnaires Tripo et les commandants) ; suppression du brouillard gris de nuit (ciel étoilé pur et lisibilité RTS/TPS) ; îles artificielles (dragues et remblais âges 8-9).",
-    "zip": {
-        "url": "https://drive.usercontent.google.com/download?id=10_xoTaHMG3sC7yv_RPAYxsMk2w_izSJb&export=download&confirm=t",
-        "size": 4798753873,
-        "sha256": "5f56c195f76e4d0d8673b55d43f38bbf26f437d42d72fdb7f09b29c84cd60802"
-    },
-    "zip_linux": {
-        "url": "https://drive.usercontent.google.com/download?id=1iV62OCzztsG4rawxmmivbOKWnQZCQw4p&export=download&confirm=t",
-        "size": 4763755444,
-        "sha256": "9f47221c8ac20c1775075fd2c8f9e6a81ef902f59f90480ca8758aee39feb5c2"
-    }
+    "build":  1796928135,
+    "version":  "2026.12.10-1942",
+    "date":  "2026-12-10",
+    "notes":  "Nouveau Jules César : nouveau modèle, glaive en main et nouvelles animations ; les armes du marché sont bien tenues dans le poing (épées, haches, marteau, arbalète). Trajan, Hannibal, Hasdrubal, Ramsès et Ahmosis ont maintenant leur propre visage. Bug corrigé : le général romain ne devient plus chauve quand il porte une armure. Chevaux : nouvelles animations, pattes correctes au pas et au galop. Armes : arcs nettoyés, lames affinées, nouvelles haches danoise et de bronze. Sons : chaque bâtiment a son bruitage quand on le sélectionne, et les unités parlent moins souvent.",
+    "zip":  {
+                "url":  "https://drive.usercontent.google.com/download?id=1EM_xAlplpiWd29nv4Qr-hAw_JDmUhAtc\u0026export=download\u0026confirm=t",
+                "size":  5016685537,
+                "sha256":  "7d012dd9b72594533619ccde377a1dec34135c87620005081135a1c61ae01e91"
+            },
+    "zip_linux":  {
+                      "url":  "https://drive.usercontent.google.com/download?id=1gvOIBtCpMGGOyYVWJnu5RES5Le0OKcAd\u0026export=download\u0026confirm=t",
+                      "size":  4981686036,
+                      "sha256":  "fdde9c15d80b101bf42b59d4bca473cd6d2a581634f209ba37dad1d32a83f12a"
+                  }
 }
