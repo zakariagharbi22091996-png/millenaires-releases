@@ -1,16 +1,16 @@
 {
-    "build":  1798112391,
-    "version":  "2026.12.24-1239",
+    "build":  1798137879,
+    "version":  "2026.12.24-1944",
     "date":  "2026-12-24",
-    "notes":  "Grande refonte. Tous les personnages sont neufs : soldats, villageois, cavaliers, éléphants, robots, 24 généraux, leurs armures et leurs casques. Chaque arme a ses propres gestes. Le combat est refait : le coup part, puis les dégâts tombent quand l’arme touche, et les chevaux et les éléphants ne se traversent plus. Six âges au lieu de dix, cinq ressources au lieu de huit. Vue à la 3e personne : plus de saut, les boss annoncent leurs coups, et un nouvel ordre « Prendre en tenaille ». Forêts, nuit, effets et sons refaits.",
+    "notes":  "Les animations et les mouvements sont refaits. Les unités qui se touchent ne vibrent plus et ne se montent plus dessus : elles se contournent, et chacune prend sa place autour de l’ennemi. Marche et course des hommes refaites, gardes de combat plus naturelles, tir à l’arc et coups à deux mains sans à-coup, villageois d’aplomb au travail. Chevaux : pas, trot, galop et charge refaits, queue qui pend et qui suit, cavalier qui accompagne sa monture. Lions, tigres, ours, loups et sangliers : déplacements et attaques refaits. Un soldat abattu tombe dans le sens du tir. Grottes plus claires, et la caméra n’y passe plus dans la roche.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1cXgBqYgS2C14ucQFkWgvU3CQ9zaOp4ZT\u0026export=download\u0026confirm=t",
-                "size":  4190719755,
-                "sha256":  "8a30d2faf6d036c9b197ba1dc95ffffc26979d22a21d60263e88cc6ad84d1ca2"
+                "url":  "https://drive.usercontent.google.com/download?id=1V9PzSjXViyRTmQW6b-r0wKydLV49z9cD\u0026export=download\u0026confirm=t",
+                "size":  4218044345,
+                "sha256":  "edd6880ce153a9176908781cf0906ccd77b109bb56c688f0ae28591aa357739d"
             },
     "zip_linux":  {
-                      "url":  "https://drive.usercontent.google.com/download?id=1XMMs1oPQjhduhUpv7BfKDUK4tvwi-VwO\u0026export=download\u0026confirm=t",
-                      "size":  4155698053,
-                      "sha256":  "964b1027a66cbad2693899a860af2ba971f05d5cf96e9409ba0348f463c260a6"
+                      "url":  "https://drive.usercontent.google.com/download?id=1BmGDBnvRk5nsBDxoEzlkj74d-ugpf8ad\u0026export=download\u0026confirm=t",
+                      "size":  4183002591,
+                      "sha256":  "bb148c43607e082be4df7194580377bb202de33f9443a84486b98f03371966be"
                   }
 }
