@@ -1,16 +1,16 @@
 {
-    "build":  1796928135,
-    "version":  "2026.12.10-1942",
-    "date":  "2026-12-10",
-    "notes":  "Nouveau Jules César : nouveau modèle, glaive en main et nouvelles animations ; les armes du marché sont bien tenues dans le poing (épées, haches, marteau, arbalète). Trajan, Hannibal, Hasdrubal, Ramsès et Ahmosis ont maintenant leur propre visage. Bug corrigé : le général romain ne devient plus chauve quand il porte une armure. Chevaux : nouvelles animations, pattes correctes au pas et au galop. Armes : arcs nettoyés, lames affinées, nouvelles haches danoise et de bronze. Sons : chaque bâtiment a son bruitage quand on le sélectionne, et les unités parlent moins souvent.",
+    "build":  1798112391,
+    "version":  "2026.12.24-1239",
+    "date":  "2026-12-24",
+    "notes":  "Grande refonte. Tous les personnages sont neufs : soldats, villageois, cavaliers, éléphants, robots, 24 généraux, leurs armures et leurs casques. Chaque arme a ses propres gestes. Le combat est refait : le coup part, puis les dégâts tombent quand l’arme touche, et les chevaux et les éléphants ne se traversent plus. Six âges au lieu de dix, cinq ressources au lieu de huit. Vue à la 3e personne : plus de saut, les boss annoncent leurs coups, et un nouvel ordre « Prendre en tenaille ». Forêts, nuit, effets et sons refaits.",
     "zip":  {
-                "url":  "https://drive.usercontent.google.com/download?id=1EM_xAlplpiWd29nv4Qr-hAw_JDmUhAtc\u0026export=download\u0026confirm=t",
-                "size":  5016685537,
-                "sha256":  "7d012dd9b72594533619ccde377a1dec34135c87620005081135a1c61ae01e91"
+                "url":  "https://drive.usercontent.google.com/download?id=1cXgBqYgS2C14ucQFkWgvU3CQ9zaOp4ZT\u0026export=download\u0026confirm=t",
+                "size":  4190719755,
+                "sha256":  "8a30d2faf6d036c9b197ba1dc95ffffc26979d22a21d60263e88cc6ad84d1ca2"
             },
     "zip_linux":  {
-                      "url":  "https://drive.usercontent.google.com/download?id=1gvOIBtCpMGGOyYVWJnu5RES5Le0OKcAd\u0026export=download\u0026confirm=t",
-                      "size":  4981686036,
-                      "sha256":  "fdde9c15d80b101bf42b59d4bca473cd6d2a581634f209ba37dad1d32a83f12a"
+                      "url":  "https://drive.usercontent.google.com/download?id=1XMMs1oPQjhduhUpv7BfKDUK4tvwi-VwO\u0026export=download\u0026confirm=t",
+                      "size":  4155698053,
+                      "sha256":  "964b1027a66cbad2693899a860af2ba971f05d5cf96e9409ba0348f463c260a6"
                   }
 }
